@@ -2,6 +2,17 @@
 
 **A free, open-source desktop toolkit for Windows 10/11 diagnostics and maintenance.**
 
+[![Download for Windows · 2.5.0 FINAL ZIP](https://img.shields.io/badge/Download_for_Windows-2.5.0_FINAL_ZIP-086862?style=for-the-badge)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Source.zip)
+
+[![Windows build · passed](https://img.shields.io/badge/Windows_build-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582)
+[![67 unit tests · passed](https://img.shields.io/badge/67_unit_tests-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582)
+[![1,385 GUI checks · passed](https://img.shields.io/badge/1%2C385_GUI_checks-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582)
+[![13 TEMP GUI checks · passed](https://img.shields.io/badge/13_TEMP_GUI_checks-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582)
+[![PDF and ZIP packaging · passed](https://img.shields.io/badge/PDF_and_ZIP_packaging-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569728)
+[![SHA-256 · published](https://img.shields.io/badge/SHA--256-published-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569728)
+
+[Source ZIP](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Source.zip) · [PDF manual](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-User-Manual.pdf) · [SHA-256 checksums](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/SHA256SUMS.txt) · [Release notes](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/tag/v2.5.0) · [What passed](#release-verification)
+
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 [![MIT License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Python tests](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/workflows/windows-ci.yml/badge.svg)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/workflows/windows-ci.yml)
@@ -18,7 +29,7 @@ This is a **feature-complete / maintenance-only status**, not an archived or aba
 
 ## Download
 
-**[Download the v2.5.0 Windows ZIP, complete source ZIP and PDF manual](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/tag/v2.5.0)**
+**[Download the Windows ZIP (v2.5.0)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Source.zip)**
 
 The **Windows ZIP** includes an **unsigned** `WindowsAdminToolkit.exe` (Python not required), a quick-start file, MIT license, and PDF manual. Extract the ZIP before running the app. The **Source ZIP** contains the Python code, tests and documentation. The PDF is also downloadable individually.
 
@@ -29,6 +40,22 @@ A free, open-source Windows diagnostics and maintenance reference with a dark de
 > **Safety and testing:** The maintainer reports testing v2.5.0 on Windows, and automated command previews, validation and GUI simulations passed. **A complete, documented real-Windows test of all 73 commands, UAC paths and supported PC configurations is not available.** Always review warnings and native command results. The executable is unsigned and this software is provided without warranty.
 
 ![Archived screenshot from v1.2.0 beta; v2.5.0 interface additions are not depicted](assets/app_preview.png)
+
+## Release verification
+
+Recorded checks for **v2.5.0**, with evidence from [test workflow](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582) and [release workflow](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569728). These badges represent completed checks for this release, not guarantees of future builds or all real-world environments.
+
+| Completed check | Result | Coverage |
+|---|---|---|
+| Python compilation and 67 unit regressions | **PASS** | Catalog and handbook consistency, 73 command definitions, drive/host/port/path validation, mocked Windows launches and denial handling, Expert Mode, TEMP scope and deletion safeguards. |
+| 1,385 GUI assertions | **PASS** | Linux/Xvfb Tkinter smoke and all 73 command click paths, input controls, copy/run/cancel/error simulations, scrolling and resizing; launches mocked. |
+| 13 TEMP GUI checks | **PASS** | Disposable fixtures; preview, selection, confirmation and safe cleanup. |
+| Windows EXE build | **PASS** | Unsigned EXE compiled on a Windows runner; file existence checked. |
+| Release packaging and PDF | **PASS** | Windows ZIP, source ZIP, 73-command PDF handbook and SHA-256 manifest generated. |
+
+See the [v2.5.0 release audit](V2_5_RELEASE_AUDIT.md) and [Windows pilot plan](WINDOWS_TEST_PLAN.md). The maintainer reports Windows use, but real execution of every command, UAC paths and all Windows configurations has not been documented. The automated GUI checks use mocked launches. The EXE remains unsigned.
+
+[Published SHA-256 manifest](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/SHA256SUMS.txt) lets users compare their downloads against the release checksums; it is not a digital signature.
 
 ## Detailed PDF Manual
 
