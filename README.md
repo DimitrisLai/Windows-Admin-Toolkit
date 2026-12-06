@@ -2,7 +2,7 @@
 
 **A free, open-source desktop toolkit for Windows 10/11 diagnostics and maintenance.**
 
-[![Download for Windows · 2.5.0 FINAL ZIP](https://img.shields.io/badge/Download_for_Windows-2.5.0_FINAL_ZIP-086862?style=for-the-badge)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Source.zip)
+[![Download for Windows · 2.5.0 FINAL ZIP](https://img.shields.io/badge/Download_for_Windows-2.5.0_FINAL_ZIP-086862?style=for-the-badge)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Windows.zip)
 
 [![Windows build · passed](https://img.shields.io/badge/Windows_build-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582)
 [![67 unit tests · passed](https://img.shields.io/badge/67_unit_tests-passed-237647?style=flat-square)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/actions/runs/39994569582)
@@ -29,7 +29,7 @@ This is a **feature-complete / maintenance-only status**, not an archived or aba
 
 ## Download
 
-**[Download the Windows ZIP (v2.5.0)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Source.zip)**
+**[Download the Windows ZIP (v2.5.0)](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases/download/v2.5.0/Windows-Admin-Toolkit-v2.5.0-Windows.zip)**
 
 The **Windows ZIP** includes an **unsigned** `WindowsAdminToolkit.exe` (Python not required), a quick-start file, MIT license, and PDF manual. Extract the ZIP before running the app. The **Source ZIP** contains the Python code, tests and documentation. The PDF is also downloadable individually.
 
